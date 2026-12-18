@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: python-backend
+  namespace: gf9l18
+spec:
+  type: ClusterIP
+  selector:
+    app: python-backend
+  ports:
+    - port: 8342
+      targetPort: 5000

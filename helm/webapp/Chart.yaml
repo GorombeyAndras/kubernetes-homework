@@ -1,0 +1,6 @@
+apiVersion: v2
+name: gf9l18hw
+description: Two-tier web application (Nginx + Python) with HPA and load generator
+type: application
+version: 0.1.0
+appVersion: "1.0"

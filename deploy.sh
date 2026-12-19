@@ -3,10 +3,16 @@ set -euo pipefail
 
 NAMESPACE="gf9l18"
 RELEASE="webapp"
+CHART="./helm/webapp"
 
-command -v helm >/dev/null || { echo "Helm nincs telepítve"; exit 1; }
+if ! command -v helm >/dev/null 2>&1; then
+  echo "Hiba: a Helm nincs telepítve." >&2
+  exit 1
+fi
 
-helm upgrade --install "$RELEASE" ./helm/webapp \
-  --namespace "$NAMESPACE" --create-namespace
+# telepít, ha a release nem létezik; frissít, ha igen
+helm upgrade --install "$RELEASE" "$CHART" \
+  --namespace "$NAMESPACE" \
+  --create-namespace
 
 helm status "$RELEASE" --namespace "$NAMESPACE"

@@ -51,7 +51,7 @@ def burn_cpu(seconds):
 
 @app.route("/api/message")
 def message():
-    return jsonify(message="Hello from Python!",
+    return jsonify(message="Hello from Python version 2!",
                    application="Kubernetes homework")
 
 

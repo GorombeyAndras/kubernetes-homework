@@ -5,6 +5,6 @@ metadata:
   namespace: gf9l18
 data:
   BACKEND_URL: "http://python-backend:8342"
-  REQUEST_INTERVAL: "1"
-  COMPUTE_DURATION: "5"
-  CONCURRENT_REQUESTS: "3"
+  REQUEST_INTERVAL: "10"
+  COMPUTE_DURATION: "1"
+  CONCURRENT_REQUESTS: "1"

@@ -40,7 +40,7 @@ data:
       </style>
     </head>
     <body>
-      <h1>Kubernetes homework</h1>
+      <h1>Kubernetes homework version 2</h1>
       <p>Kétrétegű webalkalmazás: Nginx frontend és Python backend.</p>
 
       <button onclick="callApi('/api/message')">Üzenet lekérése</button>
